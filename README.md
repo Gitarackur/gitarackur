@@ -1,38 +1,24 @@
-# `peter@github:~$ whoami`
+<div align="center">
+  <img src="./assets/terminal-profile.svg" alt="Peter Osah — software engineer, data scientist, and technical writer" width="100%">
+</div>
 
-```text
-Peter Osah
-Software Engineer · Data Scientist · Technical Writer
-
-Building web and desktop applications, developer tools,
-and software for working with scientific data.
-```
-
-`current_focus = ["systems engineering", "AI-agent tooling", "scientific software", "reliable software design"]`
+I build web and desktop applications, developer tools, and software for working with scientific data. My current interests include systems engineering, AI-agent tooling, GPU computing, and reliable software design.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Peter%20Osah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peter-osah-744118179/)
 [![X](https://img.shields.io/badge/X-@osah_peter-000000?logo=x&logoColor=white)](https://x.com/osah_peter)
 
-## `$ cat about.md`
+## `~/profile` › `about`
 
 I am a software engineer and data scientist with experience across application development and bioinformatics. I enjoy understanding how systems work, turning technical requirements into practical tools, and documenting what I learn along the way.
-
-```text
-FOCUS
-├── Application development
-├── Scientific software
-├── Systems engineering
-├── AI-agent and harness engineering
-└── Technical writing
-```
 
 - **Application development:** building web, mobile, and desktop software with TypeScript, JavaScript, and Python.
 - **Scientific software:** creating tools for exploring, analyzing, and visualizing scientific datasets.
 - **Systems engineering:** developing my knowledge of Linux, memory, CPU and I/O behavior, concurrency, performance, and reliability, with a particular interest in Rust and Zig.
-- **AI-agent and harness engineering:** experimenting with context management, tool integration, evaluation, and reproducible environments for AI agents.
+- **AI-agent and harness engineering:** experimenting with context management, tool integration, evaluation, and reproducible environments for AI agents. I am extending this work toward GPU computing to better understand the accelerated infrastructure behind AI workloads.
+- **GPU computing:** beginning hands-on work with CUDA and GPU programming, with a focus on understanding parallel execution, memory models, and how accelerated computing supports AI and scientific workloads.
 - **Technical writing:** producing practical tutorials and explanations based on technologies I have used.
 
-## `$ ls ./current-project`
+## `~/profile` › `current-project`
 
 ### `MISSION-ICARUS/`
 
@@ -46,7 +32,7 @@ The project currently explores:
 
 You can review the [source code and design notes](https://github.com/Gitarackur/MISSION-ICARUS) or download the [latest release](https://github.com/Gitarackur/MISSION-ICARUS/releases/latest).
 
-## `$ find ./writing -type f`
+## `~/profile` › `writing`
 
 I write practical guides about frontend development, application architecture, testing, and working with data.
 
@@ -91,7 +77,7 @@ I authored [**Build Web Components in Lit**](https://www.educative.io/projects/b
 
 More of my writing is available on [Refine](https://refine.dev/blog/author/peter_osah/) and [OpenReplay](https://blog.openreplay.com/authors/peter-osah/).
 
-## `$ ./skills --list`
+## `~/profile` › `technologies`
 
 My strongest day-to-day experience is with **TypeScript, JavaScript, Python, React, Node.js, and data-oriented tooling**. The lists below also include technologies I have used in projects, coursework, experiments, or technical writing; they are not intended to imply the same level of depth in every tool.
 
@@ -106,6 +92,13 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+### `currently-learning/`
+
+![CUDA](https://img.shields.io/badge/CUDA-In%20Progress-76B900?logo=nvidia&logoColor=white)
+![GPU Programming](https://img.shields.io/badge/GPU%20Programming-Foundations-4B5563)
+
+I am currently building foundational experience with CUDA, GPU architecture, parallel execution, and memory management. The goal is to apply these concepts responsibly to AI systems and scientific computing as my practical experience develops.
 
 <details>
 <summary><strong><code>languages/</code></strong></summary>
