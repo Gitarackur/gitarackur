@@ -46,11 +46,7 @@
   <text x="316" y="266" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">·</text>
   <text x="336" y="266" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">AI agents &amp; harnesses</text>
 
-  <text x="38" y="294" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">GPU computing / CUDA</text>
-  <rect x="230" y="278" width="112" height="22" rx="11" fill="#0f3d20" stroke="#238636"/>
-  <text x="286" y="294" text-anchor="middle" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">GPU FOCUS</text>
-
-  <text x="22" y="333" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">╰─</text>
-  <text x="55" y="333" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700">❯</text>
-  <rect x="79" y="318" width="9" height="19" fill="#e6edf3" opacity="0.85"/>
+  <text x="22" y="315" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">╰─</text>
+  <text x="55" y="315" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700">❯</text>
+  <rect x="79" y="300" width="9" height="19" fill="#e6edf3" opacity="0.85"/>
 </svg>

@@ -2,7 +2,7 @@
   <img src="./assets/terminal-profile.svg" alt="Peter Osah — software engineer, data scientist, and technical writer" width="100%">
 </div>
 
-I build web and desktop applications, developer tools, and software for working with scientific data. My current interests include systems engineering, AI-agent tooling, GPU computing, and reliable software design.
+I build web and desktop applications, developer tools, and software for working with scientific data. My current interests include systems engineering, AI-agent tooling, and reliable software design.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Peter%20Osah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peter-osah-744118179/)
 
@@ -13,8 +13,7 @@ I am a software engineer and data scientist with experience across application d
 - **Application development:** building web, mobile, and desktop software with TypeScript, JavaScript, and Python.
 - **Scientific software:** creating tools for exploring, analyzing, and visualizing scientific datasets.
 - **Systems engineering:** developing my knowledge of Linux, memory, CPU and I/O behavior, concurrency, performance, and reliability, with a particular interest in Rust and Zig.
-- **AI-agent and harness engineering:** building workflows around context management, tool integration, evaluation, and reproducible environments for AI agents, with GPU computing as part of the underlying systems perspective.
-- **GPU computing:** working with CUDA concepts, parallel execution, and GPU memory models in the context of AI and scientific workloads.
+- **AI-agent and harness engineering:** building workflows around context management, tool integration, evaluation, and reproducible environments for AI agents.
 - **Technical writing:** producing practical tutorials and explanations based on technologies I have used.
 
 ## `~/profile` › `current-project`
@@ -91,13 +90,6 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
-### `gpu-computing/`
-
-![CUDA](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white)
-![GPU Computing](https://img.shields.io/badge/GPU%20Computing-4B5563)
-
-My GPU-computing focus covers CUDA, parallel execution, GPU architecture, and memory management, particularly where accelerated computing intersects with AI systems and scientific software.
 
 <details>
 <summary><strong><code>languages/</code></strong></summary>
