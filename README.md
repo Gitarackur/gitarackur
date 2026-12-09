@@ -77,7 +77,7 @@ More of my writing is available on [Refine](https://refine.dev/blog/author/peter
 
 ## `~/profile` › `technologies`
 
-My primary languages and technologies include **TypeScript, JavaScript, Python, Rust, Zig, Node.js, and data-oriented tooling**. The lists below also include technologies I have used in projects, coursework, experiments, or technical writing; they are not intended to imply the same level of depth in every tool.
+My primary programming languages include **TypeScript, JavaScript, Python, Rust, and Zig**. The lists below also include frameworks, platforms, and tools I have used in projects, coursework, experiments, or technical writing; they are not intended to imply the same level of depth in every technology.
 
 ### `primary/`
 
@@ -86,7 +86,6 @@ My primary languages and technologies include **TypeScript, JavaScript, Python, 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?logo=rust&logoColor=white)
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 
 <details>
 <summary><strong><code>languages/</code></strong></summary>
@@ -132,6 +131,7 @@ My primary languages and technologies include **TypeScript, JavaScript, Python, 
 <summary><strong><code>backend-infrastructure-databases/</code></strong></summary>
 <br>
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
 ![Deno](https://img.shields.io/badge/Deno-000000?logo=deno&logoColor=white)
