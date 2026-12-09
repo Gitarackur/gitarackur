@@ -77,19 +77,17 @@ More of my writing is available on [Refine](https://refine.dev/blog/author/peter
 
 ## `~/profile` › `technologies`
 
-My strongest day-to-day experience is with **TypeScript, JavaScript, Python, React, Node.js, and data-oriented tooling**. The lists below also include technologies I have used in projects, coursework, experiments, or technical writing; they are not intended to imply the same level of depth in every tool.
+My primary languages and technologies include **TypeScript, JavaScript, Python, Rust, Zig, React, Node.js, and data-oriented tooling**. The lists below also include technologies I have used in projects, coursework, experiments, or technical writing; they are not intended to imply the same level of depth in every tool.
 
 ### `primary/`
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-CE422B?logo=rust&logoColor=white)
+![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-2B2E3A?logo=electron&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 <details>
 <summary><strong><code>languages/</code></strong></summary>
@@ -102,8 +100,6 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 ![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-CE422B?logo=rust&logoColor=white)
-![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 
 </details>
@@ -145,6 +141,7 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?logo=digitalocean&logoColor=white)
@@ -152,6 +149,7 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon-0086FF?logo=neondatabase&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white)
 ![TypeORM](https://img.shields.io/badge/TypeORM-FE0902?logo=typeorm&logoColor=white)
@@ -182,7 +180,7 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 </details>
 
 <details>
-<summary><strong><code>testing-build-deployment/</code></strong></summary>
+<summary><strong><code>developer-tools-testing-build-deployment/</code></strong></summary>
 <br>
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
@@ -192,6 +190,7 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?logo=storybook&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![GitLab Registry](https://img.shields.io/badge/GitLab%20Registry-FC6D26?logo=gitlab&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
@@ -210,11 +209,19 @@ My strongest day-to-day experience is with **TypeScript, JavaScript, Python, Rea
 </details>
 
 <details>
-<summary><strong><code>mobile-web3-project-tools-hardware/</code></strong></summary>
+<summary><strong><code>desktop-mobile-development/</code></strong></summary>
 <br>
 
+![Electron](https://img.shields.io/badge/Electron-2B2E3A?logo=electron&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?logo=react&logoColor=black)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+
+</details>
+
+<details>
+<summary><strong><code>web3-project-tools-hardware/</code></strong></summary>
+<br>
+
 ![Web3.js](https://img.shields.io/badge/Web3.js-F16822?logo=javascript&logoColor=white)
 ![ethers.js](https://img.shields.io/badge/ethers.js-2536FF?logo=ethereum&logoColor=white)
 ![Wagmi](https://img.shields.io/badge/Wagmi-1C1C1C?logo=react&logoColor=white)
