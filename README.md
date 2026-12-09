@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/terminal-profile-v2.svg" alt="Peter Osah — software engineer, data scientist, and technical writer" width="100%">
+  <img src="./assets/terminal-profile-v3.svg" alt="Peter Osah — software engineer, data scientist, and technical writer" width="100%">
 </div>
 
 I build web and desktop applications, developer tools, and software for working with scientific data. My current interests include systems engineering, AI-agent tooling, and reliable software design.
@@ -77,7 +77,7 @@ More of my writing is available on [Refine](https://refine.dev/blog/author/peter
 
 ## `~/profile` › `technologies`
 
-My primary languages and technologies include **TypeScript, JavaScript, Python, Rust, Zig, React, Node.js, and data-oriented tooling**. The lists below also include technologies I have used in projects, coursework, experiments, or technical writing; they are not intended to imply the same level of depth in every tool.
+My primary languages and technologies include **TypeScript, JavaScript, Python, Rust, Zig, Node.js, and data-oriented tooling**. The lists below also include technologies I have used in projects, coursework, experiments, or technical writing; they are not intended to imply the same level of depth in every tool.
 
 ### `primary/`
 
@@ -86,7 +86,6 @@ My primary languages and technologies include **TypeScript, JavaScript, Python, 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?logo=rust&logoColor=white)
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 
 <details>
@@ -108,6 +107,7 @@ My primary languages and technologies include **TypeScript, JavaScript, Python, 
 <summary><strong><code>frontend-ui-cms/</code></strong></summary>
 <br>
 
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Preact](https://img.shields.io/badge/Preact-673AB7?logo=preact&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
