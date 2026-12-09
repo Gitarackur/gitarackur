@@ -10,7 +10,7 @@ I build web and desktop applications, developer tools, and software for working 
 
 I am a software engineer and data scientist with experience across application development and bioinformatics. I enjoy understanding how systems work, turning technical requirements into practical tools, and documenting what I learn along the way.
 
-- **Application development:** building web, mobile, and desktop software with TypeScript, JavaScript, and Python.
+- **Application development:** building web, mobile, and desktop software with TypeScript, JavaScript, Python, and F#.
 - **Scientific software:** creating tools for exploring, analyzing, and visualizing scientific datasets.
 - **Systems engineering:** developing my knowledge of Linux, memory, CPU and I/O behavior, concurrency, performance, and reliability, with a particular interest in Rust and Zig.
 - **AI-agent and harness engineering:** building workflows around context management, tool integration, evaluation, and reproducible environments for AI agents.
