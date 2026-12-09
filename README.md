@@ -1,6 +1,18 @@
-<div align="center">
-  <img src="./assets/terminal-profile.svg" alt="Peter Osah — software engineer, data scientist, and technical writer" width="100%">
-</div>
+```console
+╭─[ macOS ]─[ ~/Gitarackur ]─[ git:main ]────────────[ ✔ 0 ]─[ 22:41 ]─╮
+╰─❯ whoami --professional
+
+Peter Osah
+Software Engineer · Data Scientist · Technical Writer
+
+╭─[ ~/Gitarackur ]─[ git:main ]─────────────────────────────────────────╮
+╰─❯ cat current-focus.txt
+
+systems · scientific software · AI agents & harnesses
+
+╭─[ ~/Gitarackur ]─[ git:main ]───────────────────────────────[ ✔ 0 ]──╮
+╰─❯ _
+```
 
 I build web and desktop applications, developer tools, and software for working with scientific data. My current interests include systems engineering, AI-agent tooling, and reliable software design.
 
