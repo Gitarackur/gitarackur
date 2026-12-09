@@ -88,17 +88,17 @@ My primary programming languages include **TypeScript, JavaScript, Python, Rust,
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white)
 
 <details>
-<summary><strong><code>languages/</code></strong></summary>
+<summary><strong><code>other-languages/</code></strong></summary>
 <br>
 
+![F#](https://img.shields.io/badge/F%23-378BBA?logo=fsharp&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
-![F#](https://img.shields.io/badge/F%23-378BBA?logo=fsharp&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 
 </details>
 
