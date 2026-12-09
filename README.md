@@ -12,7 +12,7 @@ I am a software engineer and data scientist with experience across application d
 
 - **Application development:** building web, mobile, and desktop software with TypeScript, JavaScript, Python, and F#.
 - **Scientific software:** creating tools for exploring, analyzing, and visualizing scientific datasets.
-- **Systems engineering:** developing my knowledge of Linux, memory, CPU and I/O behavior, concurrency, performance, and reliability, with a particular interest in Rust and Zig.
+- **Systems engineering:** developing my knowledge of Linux, memory, CPU, GPU, and I/O behavior, concurrency, performance, and reliability, with a particular interest in Rust and Zig.
 - **AI-agent and harness engineering:** building workflows around context management, tool integration, evaluation, and reproducible environments for AI agents.
 - **Technical writing:** producing practical tutorials and explanations based on technologies I have used.
 
