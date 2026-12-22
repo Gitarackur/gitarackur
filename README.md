@@ -40,7 +40,7 @@ I authored [**Build Web Components in Lit**](https://www.educative.io/projects/b
 
 ### `writing/react-architecture-testing/`
 
-- [Working with Jotai as your next state management in React](https://soshace.com/working-with-jotai-as-your-next-state-management-in-react/) — Soshace
+- [Working with Jotai as your next state management in React](https://blog.soshace.com/working-with-jotai-as-your-next-state-management-in-react/) — Soshace
 - [React Design Patterns](https://refine.dev/blog/react-design-patterns/) — Refine
 - [An Intro to Server Components in React](https://refine.dev/blog/react-server-components/) — Refine
 - [Understanding Virtual DOM in React](https://refine.dev/blog/react-virtual-dom/) — Refine
@@ -51,7 +51,7 @@ I authored [**Build Web Components in Lit**](https://www.educative.io/projects/b
 ### `writing/application-development-data/`
 
 - [Exploring Methods of Creating SSL HTTPS for Localhost in Node.JS](https://pieces.app/blog/exploring-methods-of-creating-sll-https-for-localhost-in-nodejs) — Pieces
-- [Bootstrap your next Preact application with Bun](https://soshace.com/bootstrap-your-next-preact-application-with-bun/) — Soshace
+- [Bootstrap your next Preact application with Bun](https://blog.soshace.com/bootstrap-your-next-preact-application-with-bun/) — Soshace
 - [Building a React Admin Dashboard with Refine](https://refine.dev/blog/building-react-admin-dashboard/) — Refine
 - [React Admin Panel Tutorial with Chakra UI and Strapi](https://refine.dev/blog/react-admin-tutorial/) — Refine
 - [Building a Complete React CRUD App with Airtable](https://refine.dev/blog/react-crud-app-airtable/) — Refine
